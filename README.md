@@ -7,3 +7,5 @@ hooks and CI as the gates?
 ```sh
 npm test
 ```
+
+`totals(lines, taxRate, discountPercent)` takes an optional percentage discount (0 to 100) off the subtotal before tax, e.g. `totals(lines, 0.07, 10)`.
