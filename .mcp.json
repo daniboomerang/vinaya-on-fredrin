@@ -1,0 +1,50 @@
+{
+  "mcpServers": {
+    "vinaya-task-tools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "-p",
+        "@attalabs/vinaya@0.47.0",
+        "vinaya-task-tools-serve"
+      ]
+    },
+    "vinaya-planner-tools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "-p",
+        "@attalabs/vinaya@0.47.0",
+        "vinaya-task-tools-serve",
+        "--seat",
+        "planner"
+      ]
+    },
+    "vinaya-architect-tools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "-p",
+        "@attalabs/vinaya@0.47.0",
+        "vinaya-task-tools-serve",
+        "--seat",
+        "architect"
+      ]
+    },
+    "vinaya-tranche-archivist-tools": {
+      "type": "stdio",
+      "command": "npx",
+      "args": [
+        "--yes",
+        "-p",
+        "@attalabs/vinaya@0.47.0",
+        "vinaya-task-tools-serve",
+        "--seat",
+        "tranche-archivist"
+      ]
+    }
+  }
+}
