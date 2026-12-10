@@ -1,0 +1,11 @@
+{
+  "name": "vinaya-on-fredrin",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Small invoice library used to test Vinaya's workflow running inside Fredrin.",
+  "scripts": {
+    "test": "node --experimental-strip-types --no-warnings --test test/*.test.ts"
+  },
+  "engines": { "node": ">=22.6" }
+}
